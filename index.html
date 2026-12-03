@@ -62,6 +62,10 @@
       ]
     }
     </script>
+<style>
+        .pitch-reel { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 0.375em; background: #111; object-fit: cover; }
+        .pitch-caption { margin-top: 0.75em; font-size: 0.9em; opacity: 0.8; }
+    </style>
 </head>
 
 <body class="is-preload">
@@ -95,6 +99,22 @@
                     <span class="image object">
                         <img src="images/usang-pitch.jpg" alt="Usang Emmanuel, founder of KOLAPPTECH LTD, pitching Kola on stage in Lagos" />
                     </span>
+                </section>
+
+                <section id="on-stage">
+                    <header class="major">
+                        <h2>On Stage</h2>
+                    </header>
+                    <video class="pitch-reel" autoplay muted loop playsinline preload="metadata" poster="images/pitch-reel.jpg" aria-label="Short clips of Usang Emmanuel pitching Kola on stage at events in Lagos">
+                        <source src="videos/pitch-reel.mp4" type="video/mp4" />
+                    </video>
+                    <p class="pitch-caption">Pitching Kola at the OpenAI x Paystack forum, on stage at Learn2Earn Academy, at the BimpeAI Lagos Agentic AI Hack Night, and receiving an award.</p>
+                    <script>
+                        (function () {
+                            var v = document.querySelector('.pitch-reel');
+                            if (v && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; }
+                        })();
+                    </script>
                 </section>
 
                 <section id="experience">
